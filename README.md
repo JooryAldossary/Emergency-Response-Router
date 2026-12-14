@@ -11,7 +11,7 @@ A collaborative university project developed as part of CS 412 — Algorithm Ana
 
 Developed collaboratively as part of the Algorithm Analysis and Design course at Imam Abdulrahman Bin Faisal University.
 
-- Joory Ali Aldossary
+- Joory Aldossary
 - Ameera Alrashdi
 - Sukainah Alhassan
 - Abrar Alkhalifah
