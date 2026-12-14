@@ -1,9 +1,5 @@
 # Emergency Response Router
 
-<p align="center">
-  <img src="Read%20Me.jpeg" alt="Emergency Response Router project cover" width="550">
-</p>
-
 A collaborative university project developed as part of CS 412 — Algorithm Analysis and Design at Imam Abdulrahman Bin Faisal University.
 
 ## Project Files
