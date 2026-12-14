@@ -6,7 +6,6 @@ A collaborative university project developed as part of CS 412 — Algorithm Ana
 
 - [Project report](Algorithm%20Analysis%20and%20Design%20Project.pdf)
 - [Project source code (ZIP)](Emergency%20Response%20Router.zip)
-- [Project overview](Read%20Me.jpeg)
 
 ## Contributors
 
